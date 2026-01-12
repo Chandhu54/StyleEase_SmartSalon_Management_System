@@ -1,0 +1,313 @@
+/* ================= App Base Styles ================= */
+.App {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFF4E1; /* light beige background */
+  min-height: 100vh;
+  color: #B77A3E; /* salon accent brown */
+}
+
+.App-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  padding: 2rem;
+  background-color: #FFF4E1;
+  color: #B77A3E;
+}
+
+.App-link {
+  color: #B77A3E;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.App-link:hover {
+  color: #fbbf24; /* amber accent on hover */
+}
+
+/* ================= Animations ================= */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSlow {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.8s ease-out;
+}
+
+.animate-fadeInSlow {
+  animation: fadeInSlow 1.2s ease-in-out;
+}
+
+/* ================= Buttons ================= */
+.primary-btn {
+  background: #fbbf24;      
+  color: #000;                
+  border-radius: 999px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #facc15;
+  transform: scale(1.05);
+}
+
+.secondary-btn {
+  background: #fbbf24;      
+  color: #000;                
+  border-radius: 999px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background: #facc15;        
+  transform: scale(1.05);
+}
+
+
+
+/* ================= Cards ================= */
+.card {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px rgba(183, 122, 62, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(183, 122, 62, 0.3);
+}
+
+/* ================= Inputs ================= */
+.input {
+  padding: 12px;
+  width: 100%;
+  border: 2px solid #fbbf24;
+  background: #fff8e6;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.input:focus {
+  border-color: #d97706;
+  box-shadow: 0 0 8px #fbbf24;
+}
+
+/* ================= Headings ================= */
+h1, h2, h3, h4 {
+  color: #B77A3E;
+  font-weight: 700;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+  .App-header {
+    font-size: calc(8px + 3vmin);
+    padding: 1rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+}
+/* REMOVE GLOBAL SCROLL */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* FULL SCREEN BANNER */
+.banner {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* IMAGE & VIDEO */
+.media-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 2;
+}
+
+/* CONTENT */
+.content {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+.tagline {
+  letter-spacing: 0.3em;
+  color: #fcd34d;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.content h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.content h1 span {
+  color: #fbbf24;
+}
+
+.desc {
+  max-width: 520px;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.primary-btn {
+  background: #fbbf24;
+  color: #000;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.secondary-btn {
+  border: 1px solid #fbbf24;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+
+
+/* ===== SALON NAVBAR ===== */
+.salon-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  background: linear-gradient(to right, #8dc63f, #cddc39);
+  color: #2e2e2e;
+  font-weight: 600;
+}
+
+/* LEFT LOGO */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+}
+
+/* CENTER MENU */
+.nav-center {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #2e2e2e;
+  font-size: 15px;
+}
+
+.nav-link.active {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* RIGHT LOGIN */
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.login-btn {
+  background: #fbc02d;
+  border: none;
+  padding: 7px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* REMOVE MOBILE CLUTTER */
+@media (max-width: 768px) {
+  .nav-center {
+    display: none;
+  }
+}
